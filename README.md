@@ -1,32 +1,84 @@
-# La Rosa e il Bambino
+# The Rose and the Child
 
-Un'applicazione interattiva sviluppata in Unity e C# come progetto di apprendimento avanzato per approfondire programmazione orientata agli oggetti, architettura software e sviluppo di interfacce utente.
+An interactive narrative game developed with Unity and C# as an advanced learning project focused on object-oriented programming, software architecture, state management, and interactive UI development.
 
-    
 ## Overview
 
-**La Rosa e il Bambino** è il primo progetto che ho sviluppato utilizzando Unity e C#.
+**The Rose and the Child** was my first project developed using Unity and C#.
 
-L'obiettivo principale non era soltanto realizzare un videogioco completo, ma utilizzare il progetto come ambiente di apprendimento per acquisire esperienza pratica nella progettazione software, nella gestione dello stato applicativo, nello sviluppo di sistemi modulari e nella costruzione di interfacce utente interattive.
+The main goal was not only to create a complete interactive experience, but also to use the project as a practical learning environment for exploring software design, application state management, modular systems, data-driven development, and interactive user interfaces.
 
-Il progetto è stato sviluppato interamente in autonomia nell'arco di oltre un anno, occupandomi di tutte le fasi del ciclo di sviluppo:
+The project was developed independently over more than a year, covering the entire development lifecycle:
 
-- Analisi e progettazione
-- Architettura software
-- Sviluppo in C#
-- UI e UX
-- Gestione dati
-- Localizzazione
-- Testing e debugging
-- Asset creation e animazioni
+- Analysis and design
+- Software architecture
+- C# development
+- UI and UX
+- Data management
+- Localization
+- Testing and debugging
+- Asset creation and animation
+
+## Tech Stack
+
+### Languages
+
+- C#
+
+### Engine & Frameworks
+
+- Unity
+- Unity UI
+- TextMeshPro
+- Unity Localization
+
+### Data Management
+
+- JSON
+- Binary Serialization
+
+### Software Engineering
+
+- Object-Oriented Programming
+- State Machine Architecture
+- Data-Driven Design
+- Modular Architecture
+- Serialization
+- Event-Driven Systems
+
+### UI & Interaction
+
+- Unity UI
+- Mobile Touch Input
+- Animation Controllers
+- UI Animation
+- Responsive Mobile-Oriented Interfaces
+
+## Features
+
+- Custom Dialogue System
+- Data-Driven Story Progression
+- Interactive Tutorial
+- Turn-Based / State-Driven Combat Flow
+- Custom Typewriter Text Rendering
+- Save & Load System
+- Dynamic Resource Loading
+- Character State Management
+- Animation State Management
+- Custom Parallax System
+- Event Sequencing Framework
+- Multi-language Localization
+- Mobile Touch Input
+- Mobile-Oriented UI
+- Visual Feedback and UI Transitions
 
 ## Software Engineering Highlights
 
 ### State-Driven Architecture
 
-L'applicazione utilizza una gestione centralizzata dello stato tramite enumerazioni e state machine dedicate.
+The application uses centralized state management through dedicated enumerations and state machines.
 
-Tra gli stati gestiti:
+The main state flows include:
 
 - Application Lifecycle
 - Navigation Flow
@@ -34,78 +86,78 @@ Tra gli stati gestiti:
 - Character States
 - Tutorial States
 
-Questo approccio ha permesso di mantenere il comportamento dell'applicazione prevedibile, modulare e facilmente estendibile.
+This approach helped keep application behavior predictable, modular, and easier to extend.
 
 ### Data-Driven Content Management
 
-La progressione narrativa è completamente separata dalla logica applicativa.
+Narrative progression is separated from the application's core logic.
 
-Eventi, dialoghi e configurazioni vengono caricati dinamicamente da file JSON strutturati.
+Events, dialogues, and configuration data are loaded dynamically from structured JSON files.
 
-Vantaggi:
+This provides:
 
-- Separazione tra dati e codice
-- Maggiore manutenibilità
-- Contenuti facilmente modificabili
-- Supporto nativo alla localizzazione
+- Separation between data and code
+- Improved maintainability
+- Easily editable content
+- Support for localized content
 
 ### Modular System Design
 
-L'applicazione è organizzata in sistemi specializzati con responsabilità ben definite:
+The application is organized into specialized systems with clearly defined responsibilities:
 
-- GameManager
-- DialogueManager
-- BattleManager
-- TutorialManager
+- `GameManager`
+- `DialogueManager`
+- `BattleManager`
+- `TutorialManager`
 - Localization Systems
 - Save Systems
 
-Ogni modulo gestisce un singolo dominio funzionale riducendo l'accoppiamento tra componenti.
+Each module is responsible for a specific functional domain, helping reduce coupling between components and making the codebase easier to maintain.
 
 ### Persistence Layer
 
-Implementazione di un sistema di persistenza tramite serializzazione binaria.
+The project includes a persistence system based on binary serialization.
 
-Dati salvati:
+Persisted data includes:
 
-- Checkpoint
-- Progressione
-- Statistiche del personaggio
-- Livello di difficoltà
+- Checkpoints
+- Game progression
+- Character statistics
+- Difficulty level
 
-Il sistema consente il recupero dello stato dell'applicazione tra sessioni differenti.
+The system allows the application state to be restored across different sessions.
 
 ### Localization Architecture
 
-Supporto multilingua completo mediante:
+The application includes a complete multi-language localization system based on:
 
 - Unity Localization Tables
-- JSON localizzati
-- Fallback automatici
+- Localized JSON data
+- Automatic fallbacks
 
-Lingue supportate:
+Supported languages:
 
-- Italiano
-- Inglese
-- Francese
-- Tedesco
-- Spagnolo
+- Italian
+- English
+- French
+- German
+- Spanish
 
 ### Asynchronous Workflows
 
-Utilizzo estensivo di Coroutines per la gestione di processi asincroni:
+Unity Coroutines are extensively used to coordinate asynchronous and time-dependent workflows, including:
 
-- Animazioni UI
-- Sequenze narrative
-- Tutorial guidati
-- Transizioni
-- Eventi temporizzati
+- UI animations
+- Narrative sequences
+- Guided tutorials
+- Scene and UI transitions
+- Timed events
 
-## User Interface Development
+## User Interface
 
-Una parte significativa del progetto è stata dedicata alla progettazione e implementazione dell'interfaccia utente.
+A significant part of the project was dedicated to designing and implementing the user interface.
 
-Funzionalità sviluppate:
+The application includes:
 
 - Main Menu
 - Dialogue System
@@ -115,26 +167,12 @@ Funzionalità sviluppate:
 - Power-Up Screens
 - End Game Screens
 
-Particolare attenzione è stata dedicata al feedback visivo e all'esperienza utente attraverso:
+Particular attention was given to visual feedback and user experience through:
 
-- Animazioni contestuali
-- Transizioni fluide
-- Effetti visivi
-- Gestione degli input touch
-
-## Technical Features
-
-- Custom Dialogue System
-- Typewriter Text Rendering
-- Touch Input Handling
-- Save & Load System
-- Dynamic Resource Loading
-- Animation State Management
-- Custom Parallax System
-- Event Sequencing Framework
-- Data-Driven Story Progression
-- Mobile-Oriented UI
-
+- Contextual animations
+- Smooth transitions
+- Visual effects
+- Touch input handling
 
 ## Screenshots
 
@@ -143,55 +181,28 @@ Particolare attenzione è stata dedicata al feedback visivo e all'esperienza ute
   <img width="450" alt="Screenshot #2" src="https://github.com/user-attachments/assets/c641773e-93d4-46d0-bebf-9619ab689377" />
 </p>
 
-## Technologies
-
-### Languages
-
-- C#
-
-### Development
-
-- Object-Oriented Programming
-- State Machine Architecture
-- Data-Driven Design
-- Modular Architecture
-- Serialization
-
-### Engine & Tools
-
-- Unity
-- TextMeshPro
-- Unity Localization
-
-### Data Management
-
-- JSON
-- Binary Serialization
-
-### UI Development
-
-- Unity UI
-- Mobile Touch Input
-- Animation Controllers
-
 ## Key Skills Demonstrated
 
-Questo progetto mi ha permesso di sviluppare competenze direttamente trasferibili allo sviluppo Front-End e Full-Stack:
+This project allowed me to develop skills that are transferable to software development beyond game development, particularly in Front-End and Full-Stack environments:
 
 - Software Architecture
+- Object-Oriented Programming
 - State Management
 - UI Development
 - User Experience Design
 - Data Modeling
+- Data-Driven Development
 - Localization
 - Modular Design
 - Application Lifecycle Management
+- Serialization
+- Asynchronous Programming
 - Debugging & Troubleshooting
 - Independent Project Ownership
 
 ## Project Status
 
-Completed.
+**Completed**
 
 Released as a personal learning project and software engineering portfolio piece.
 
@@ -199,4 +210,4 @@ Released as a personal learning project and software engineering portfolio piece
 
 The source code is private.
 
-This public repository exists as a showcase of the project and the software engineering concepts explored during development.
+This public repository serves as a showcase of the project, its architecture, technical implementation, and the software engineering concepts explored throughout its development.
